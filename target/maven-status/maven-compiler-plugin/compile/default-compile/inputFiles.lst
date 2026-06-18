@@ -1,0 +1,5 @@
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/postcode-io-gateway/src/main/java/com/jobseekercopilot/postcodeiogateway/client/PostcodeIoApiClient.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/postcode-io-gateway/src/main/java/com/jobseekercopilot/postcodeiogateway/model/PostcodeLocation.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/postcode-io-gateway/src/main/java/com/jobseekercopilot/postcodeiogateway/controller/PostcodeController.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/postcode-io-gateway/src/main/java/com/jobseekercopilot/postcodeiogateway/PostcodeIoGatewayApplication.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/postcode-io-gateway/src/main/java/com/jobseekercopilot/postcodeiogateway/service/PostcodeService.java
