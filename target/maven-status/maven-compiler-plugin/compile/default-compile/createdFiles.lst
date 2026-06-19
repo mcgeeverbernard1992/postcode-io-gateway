@@ -1,0 +1,8 @@
+com/jobseekercopilot/postcodeiogateway/PostcodeIoGatewayApplication.class
+com/jobseekercopilot/postcodeiogateway/client/PostcodeIoApiClient$OutcodeResponse.class
+com/jobseekercopilot/postcodeiogateway/client/PostcodeIoApiClient$PostcodeResponse.class
+com/jobseekercopilot/postcodeiogateway/client/PostcodeIoApiClient.class
+com/jobseekercopilot/postcodeiogateway/service/PostcodeService.class
+com/jobseekercopilot/postcodeiogateway/controller/PostcodeController.class
+com/jobseekercopilot/postcodeiogateway/model/PostcodeLocation.class
+com/jobseekercopilot/postcodeiogateway/client/PostcodeIoApiClient$OutcodeResult.class
